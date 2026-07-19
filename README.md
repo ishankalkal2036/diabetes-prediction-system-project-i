@@ -37,6 +37,8 @@ What This Project Does
 
  
  Dataset
+ 
 Pima Indians Diabetes Dataset
+
 768 patient records
 
